@@ -8,7 +8,7 @@ This public edition uses your OpenAI API key for OCR and drafting. It works from
 
 https://github.com/user-attachments/assets/c9c87e06-b206-489f-8972-b26ba5367925
 
-This recording shows an earlier version of NyAILipi. It uses prepared transcripts for the D2 case and shows how to review documents and generate a Hindi draft order.
+This recording shows an the private version of NyAILipi , NyAILipi-Core. It uses prepared transcripts for the D2 case and shows how to review documents and generate a Hindi draft order.
 
 ## Run locally
 

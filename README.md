@@ -4,6 +4,12 @@ Prepare a Hindi draft order for one interim application. Review scans beside the
 
 This public edition uses your OpenAI API key for OCR and drafting. It works from the documents you provide and does not independently verify facts or legal citations. Review every draft before use.
 
+## Video demo
+
+[Watch the D2 walkthrough (3:38, MP4)](./nyailipi-demo.mp4)
+
+This recording shows an earlier version of NyAILipi. It uses prepared transcripts for the D2 case and shows how to review documents and generate a Hindi draft order.
+
 ## Run locally
 
 Install Python 3.11 or newer and Node.js with npm. From the repository folder, create a virtual environment and activate it.

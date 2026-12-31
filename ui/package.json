@@ -1,0 +1,20 @@
+{
+  "name": "nyailipi-ui",
+  "version": "1.0.0",
+  "description": "NyAILipi Hindi drafting workspace",
+  "private": true,
+  "scripts": {
+    "start": "python server.py",
+    "check": "node --check app.js && node --check editor.js && node --check workspace.js",
+    "test": "node --test *.test.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "diff": "^10.0.1",
+    "htm": "3.1.1",
+    "preact": "11.0.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
